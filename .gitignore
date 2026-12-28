@@ -221,6 +221,76 @@ Cargo.lock
 *~
 
 # OS files
+# Gradle
+.gradle/
+# Local configuration
+local.properties
+# Sensitive keystore files (production keystores should not be committed)
+release.keystore
+production.keystore
+*.p12
+*.jks
+*.keystore
+keystore/
+app/keystore/
+*.iml
+*.DS_Store
+# Build performance reports
+build-reports/
+# Node.js dependencies
+.vite/
+# Environment files
+*.env
+*.env.*
+# Development cache directories
+temp/
+tmp/
+# Android SDK
+android_sdk/
+# Large binary files that shouldn't be in Git
+*.apk
+*.aab
+*.ipa
+*.msi
+*.dmg
+*.deb
+*.rpm
+# Large database files
+*.db
+*.sqlite
+*.sqlite3
+metadata.db
+# Large media files
+*.mp4
+*.mkv
+*.avi
+*.mov
+*.wmv
+*.flv
+*.mp3
+*.flac
+*.wav
+*.ogg
+*.m4a
+*.aac
+# Zip and archive files
+*.zip
+*.rar
+*.7z
+*.tar
+*.tar.gz
+*.tar.bz2
+# Build artifacts and temporary files
+builds/*.apk
+builds/*.aab
+builds/*.db
+builds/temp/
+builds/cache/
+# Log files
+logs/
+# Cache directories
+cache/
+# OS generated files
 .DS_Store
 .DS_Store?
 ._*
@@ -242,3 +312,12 @@ docker-compose.override.yml
 /tmp/
 *.tmp
 *.temp
+# Analysis output directories
+out/
+analysis-output/
+# Tool downloads
+tools/downloads/
+*_test_results.json
+workflow_*.json
+*.md5
+*.sha256
